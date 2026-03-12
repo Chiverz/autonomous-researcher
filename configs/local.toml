@@ -1,0 +1,10 @@
+[paths]
+markets = "../data/samples/markets.csv"
+price_history = "../data/samples/price_history.parquet"
+resolutions = "../data/samples/resolutions.csv"
+events = "../data/samples/events.csv"
+
+[replay]
+start_time = ""
+end_time = ""
+max_steps = 8

@@ -1,0 +1,3 @@
+market_id,title,description,rules_text,outcome_type,created_at,close_at,resolve_at,category,status,url_or_slug,market_family_id,source_confidence
+mkt_1,Will GDP QoQ be positive?,Sample market,Positive if official release > 0,binary,2024-01-01T00:00:00Z,2024-03-31T23:59:59Z,2024-04-30T12:00:00Z,macro,resolved,will-gdp-positive,fam_macro_q1,0.9
+mkt_2,Will CPI YoY be above 3%?,Sample market,Positive if official release > 3,binary,2024-01-05T00:00:00Z,2024-03-31T23:59:59Z,2024-04-10T12:00:00Z,macro,resolved,will-cpi-above-3,fam_macro_q1,0.9

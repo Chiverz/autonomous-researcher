@@ -1,0 +1,6 @@
+contest_id,state,election_date,seat_type,incumbent_party,open_seat,winner,winner_party,resolution_source
+us_senate_2024_arizona,Arizona,2024-11-05,regular,Independent,true,Ruben Gallego,Democratic,official_or_curated
+us_senate_2024_michigan,Michigan,2024-11-05,regular,Democratic,true,TBD,TBD,official_or_curated
+us_senate_2024_nevada,Nevada,2024-11-05,regular,Democratic,false,TBD,TBD,official_or_curated
+us_senate_2024_ohio,Ohio,2024-11-05,regular,Democratic,false,TBD,TBD,official_or_curated
+us_senate_2024_pennsylvania,Pennsylvania,2024-11-05,regular,Democratic,false,TBD,TBD,official_or_curated

@@ -1,0 +1,47 @@
+dataset:
+  family: us_senate_2024
+  contests_include: []
+  contests_exclude: []
+  min_snapshot_count: 50
+  allowed_link_confidence:
+    - high
+    - medium
+  include_special_elections: false
+
+split:
+  method: time
+  train_end: "2024-10-01T00:00:00Z"
+  test_start: "2024-10-01T00:00:00Z"
+
+execution:
+  decision_delay_seconds: 300
+  slippage_bps: 50
+  max_hold_minutes: 1440
+  position_size_mode: fixed
+  fixed_notional: 100.0
+
+benchmarks:
+  - name: no_trade
+    enabled: true
+
+  - name: random_sanity
+    enabled: true
+    max_trades_per_contest: 3
+    seed: 42
+
+  - name: naive_mean_reversion
+    enabled: true
+    lookback_snapshots: 3
+    move_threshold_bps: 800
+    exit_mode: time_or_partial_reversion
+
+  - name: simple_divergence
+    enabled: true
+    reference_mode: family_consensus
+    divergence_threshold_bps: 1000
+    min_reference_contests: 3
+
+report:
+  output_dir: experiments/reports
+  include_trade_log: true
+  include_assumptions: true

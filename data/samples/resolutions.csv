@@ -1,0 +1,3 @@
+market_id,resolved_outcome,resolution_timestamp,resolution_source,resolution_confidence
+mkt_1,YES,2024-04-30T12:00:00Z,official_release,0.95
+mkt_2,NO,2024-04-10T12:00:00Z,official_release,0.95
